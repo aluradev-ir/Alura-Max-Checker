@@ -1,113 +1,72 @@
 # AluraDev Lite Checker
 
-<p align="center"><img src="assets/aluradev-lite-checker.svg" alt="AluraDev Lite Checker" width="720"></p>
-<p align="center"><strong>A lightweight, read-only Windows system status checker.</strong><br><strong>ابزار سبک و فقط‌خواندنی برای بررسی وضعیت ویندوز</strong></p>
+<p align="center"><img src="assets/aluradev-lite-checker.svg" alt="AluraDev Lite Checker" width="100%"></p>
+
+<p align="center"><strong>Clear system insights. No automatic changes.</strong><br>بررسی شفاف وضعیت سیستم، بدون تغییر خودکار تنظیمات</p>
+
 <p align="center">
-<img src="https://img.shields.io/badge/Product-Lite%20Checker-9b1c31?style=for-the-badge" alt="Lite Checker">
-<img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-2563eb?style=for-the-badge" alt="Windows">
-<img src="https://img.shields.io/badge/Mode-Read--Only-16a34a?style=for-the-badge" alt="Read only">
-<img src="https://img.shields.io/badge/Language-English%20%7C%20Persian-6b7280?style=for-the-badge" alt="Bilingual">
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-2563eb?style=flat-square" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/Architecture-x64-64748b?style=flat-square" alt="x64">
+  <img src="https://img.shields.io/badge/Mode-Read--only-16a34a?style=flat-square" alt="Read only">
+  <img src="https://img.shields.io/badge/AluraDev-Lite%20Checker-a51e32?style=flat-square" alt="AluraDev Lite Checker">
 </p>
 
----
+**AluraDev Lite Checker** is a lightweight Windows utility designed to present selected system configuration and security-status information in a clear, easy-to-read interface.
 
-## English
+**AluraDev Lite Checker** ابزاری سبک برای ویندوز است که اطلاعات منتخب سیستم و وضعیت برخی قابلیت‌های امنیتی را در محیطی ساده و قابل‌فهم نمایش می‌دهد.
 
-**AluraDev Lite Checker** is a lightweight Windows diagnostic utility that collects selected system configuration and security-status signals and presents them in a clear report.
+## What it is
 
-> **This is Lite Checker — not Alura Scanner.** It is a read-only system information utility. It does not scan game files, inspect player activity, detect cheats, or enforce server policies.
+- A local system-information and status utility.
+- Designed for Windows 10 and Windows 11 x64.
+- Read-only by design: it does not automatically change Windows settings.
+- Built to communicate uncertain or unavailable values honestly.
 
-### Checks covered by the current source baseline
+## What it is not
 
-- Windows version, build, and edition
-- Automatic time synchronization and display resolution
-- Microsoft Defender status and real-time protection
-- Antivirus presence and selected Windows security settings
-- Memory Integrity / HVCI and vulnerable-driver blocklist status
-- Smart App Control status
-- Riot Vanguard and FACEIT Anti-Cheat presence
-- EAC / BattlEye presence
-- Overclocking and RGB utility presence
-- Virtualization indicators
-- Secure Boot and Fast Boot status
-- Visual C++ 2015–2022 x64 runtime presence
+This product is **Lite Checker — not Alura Scanner**. It is not an anti-cheat, does not inspect game files or player activity, does not detect cheats, and does not enforce server policies.
 
-Some values cannot be reliably determined through standard Windows interfaces on every device. Those results must be shown as **Unknown / Not available**, never guessed.
+## Product principles
 
-### Safety & privacy
+- **Read-only:** no automatic changes to Defender, Secure Boot, TPM, drivers, or firmware.
+- **Transparent:** unavailable values should be reported as unknown, not guessed.
+- **Local-first:** diagnostic reports should not be silently uploaded.
+- **Responsible releases:** only tested builds should be distributed.
 
-- Read-only diagnostics; no automatic changes to Windows settings.
-- Does not disable Defender, Secure Boot, TPM, or other security controls.
-- No kernel driver is installed by the checker.
-- No silent upload of diagnostic reports should occur.
-- See [Privacy & Data Handling](docs/PRIVACY.md).
+## انتشار و دانلود
 
-### Download
+نسخه اجرایی فقط پس از ساخت و تست روی ویندوز منتشر می‌شود. در حال حاضر اگر فایل اجرایی تأییدشده‌ای در بخش Releases وجود نداشته باشد، به معنی آماده نبودن نسخه عمومی است.
 
-A verified executable will be published under **Releases** only after a Windows x64 build and runtime validation. Until then, this repository does not claim to contain a production-ready executable.
+- **Releases:** https://github.com/aluradev-ir/Alura-Max-Checker/releases
+- **Website:** https://aluradev.ir
+- **Private development repository:** application source and engineering files are maintained separately and are not published here.
 
-### Build status
+## حریم خصوصی
 
-Static source validation passed. A real Windows WPF build and runtime smoke test are still required. See [BUILD-STATUS.md](BUILD-STATUS.md).
-
----
+See [Privacy & Data Handling](docs/PRIVACY.md) for the public privacy principles.
 
 ## فارسی
 
-**AluraDev Lite Checker** یک ابزار سبک ویندوز است که تعدادی از مشخصات، تنظیمات و وضعیت‌های امنیتی سیستم را جمع‌آوری کرده و به‌شکل گزارشی قابل‌فهم نمایش می‌دهد.
+AluraDev Lite Checker برای نمایش اطلاعات منتخب سیستم و وضعیت برخی تنظیمات ویندوز طراحی شده است.
 
-> **این محصول Lite Checker است، نه Alura Scanner.** وظیفه آن بررسی اطلاعات و وضعیت سیستم به‌شکل فقط‌خواندنی است. فایل‌های بازی را اسکن نمی‌کند، فعالیت بازیکن را بررسی نمی‌کند، تقلب را تشخیص نمی‌دهد و هیچ سیاستی را روی سرور اعمال نمی‌کند.
+- ابزار فقط‌خواندنی است و تنظیمات امنیتی یا سیستمی را خودکار تغییر نمی‌دهد.
+- اگر مقدار قابل‌اعتماد نباشد، باید «نامشخص» نمایش داده شود.
+- گزارش‌ها نباید بدون اطلاع کاربر به سرور ارسال شوند.
+- این محصول با Alura Scanner متفاوت است و هیچ قابلیت ضدتقلب یا اسکن فایل بازی ندارد.
 
-### موارد بررسی‌شده در سورس فعلی
+## Project
 
-- نسخه، شماره ساخت و ویرایش ویندوز
-- همگام‌سازی خودکار ساعت و وضوح تصویر
-- وضعیت Microsoft Defender و محافظت بلادرنگ
-- وجود آنتی‌ویروس و برخی تنظیمات امنیتی ویندوز
-- Memory Integrity / HVCI و فهرست مسدودسازی درایورهای آسیب‌پذیر
-- وضعیت Smart App Control
-- وجود Riot Vanguard و FACEIT Anti-Cheat
-- وجود EAC و BattlEye
-- وجود ابزارهای اورکلاک و RGB
-- نشانه‌های مجازی‌سازی
-- وضعیت Secure Boot و Fast Boot
-- وجود Visual C++ 2015–2022 نسخه x64
-
-اگر تشخیص یک مقدار از طریق رابط‌های استاندارد ویندوز قابل‌اعتماد نباشد، نتیجه باید **Unknown / نامشخص** نمایش داده شود؛ نه اینکه حدس زده شود.
-
-### امنیت و حریم خصوصی
-
-- بررسی‌ها فقط‌خواندنی هستند و تنظیمات ویندوز را خودکار تغییر نمی‌دهند.
-- Defender، Secure Boot، TPM یا سایر قابلیت‌های امنیتی غیرفعال نمی‌شوند.
-- برنامه درایور کرنل نصب نمی‌کند.
-- گزارش تشخیصی نباید بدون اطلاع کاربر بارگذاری شود.
-- [اطلاعیه حریم خصوصی](docs/PRIVACY.md) را مطالعه کنید.
-
-### دانلود
-
-فایل اجرایی تأییدشده فقط پس از ساخت واقعی روی Windows x64 و گذراندن تست‌های اجرایی در بخش **Releases** منتشر می‌شود. تا آن زمان ادعایی مبنی بر آماده‌بودن نسخه نهایی وجود ندارد.
-
-### وضعیت ساخت
-
-اعتبارسنجی ایستای سورس موفق بوده است؛ اما ساخت واقعی WPF روی ویندوز و تست اجرایی هنوز باید انجام شود. جزئیات در [BUILD-STATUS.md](BUILD-STATUS.md) قرار دارد.
-
----
-
-## Project information
-
-| Field | Value |
+| Item | Value |
 |---|---|
 | Product | AluraDev Lite Checker |
 | Publisher | AluraDev |
-| Website | https://aluradev.ir |
-| Platform | Windows 10 / Windows 11 |
+| Platform | Windows 10 / 11 |
 | Architecture | x64 |
-| Application | WPF desktop utility |
-| Diagnostic mode | Read-only |
-| Product family | Lite Checker — not Scanner |
+| Mode | Read-only |
+| Website | https://aluradev.ir |
 
 ## License
 
-No license has been granted yet. All rights remain with the copyright holder unless a license file is added. Do not redistribute or modify this project without permission.
+All rights reserved. No permission to redistribute or modify is granted unless a license is added by the copyright holder.
 
 <p align="center"><strong>AluraDev</strong> · <a href="https://aluradev.ir">aluradev.ir</a></p>
