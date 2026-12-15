@@ -5,10 +5,10 @@
 <p align="center"><strong>Clear system insights. No automatic changes.</strong><br>بررسی شفاف وضعیت سیستم، بدون تغییر خودکار تنظیمات</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-2563eb?style=flat-square" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-87929E?style=flat-square" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/Architecture-x64-64748b?style=flat-square" alt="x64">
-  <img src="https://img.shields.io/badge/Mode-Read--only-16a34a?style=flat-square" alt="Read only">
-  <img src="https://img.shields.io/badge/SOLAR Studio-Lite%20Checker-a51e32?style=flat-square" alt="SOLAR Lite Checker">
+  <img src="https://img.shields.io/badge/Mode-Read--only-FFB84D?style=flat-square" alt="Read only">
+  <img src="https://img.shields.io/badge/SOLAR Studio-Lite%20Checker-FFB84D?style=flat-square" alt="SOLAR Lite Checker">
 </p>
 
 **SOLAR Lite Checker** is a lightweight Windows utility designed to present selected system configuration and security-status information in a clear, easy-to-read interface.
