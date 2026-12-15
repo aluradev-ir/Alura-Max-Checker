@@ -69,4 +69,4 @@ SOLAR Lite Checker برای نمایش اطلاعات منتخب سیستم و �
 
 All rights reserved. No permission to redistribute or modify is granted unless a license is added by the copyright holder.
 
-<p align="center"><strong>SOLAR Studio</strong> · <a href="https://github.com/solarstudio-ir/SOLAR-Studio">aluradev.ir</a></p>
+<p align="center"><strong>SOLAR Studio</strong> · <a href="https://github.com/solarstudio-ir/SOLAR-Studio">GitHub</a></p>
