@@ -1,6 +1,6 @@
 # SOLAR Lite Checker
 
-<p align="center"><img src="assets/aluradev-lite-checker.svg" alt="SOLAR Lite Checker" width="100%"></p>
+<p align="center"><img src="assets/solar-lite-checker.svg" alt="SOLAR Lite Checker" width="100%"></p>
 
 <p align="center"><strong>Clear system insights. No automatic changes.</strong><br>بررسی شفاف وضعیت سیستم، بدون تغییر خودکار تنظیمات</p>
 
@@ -37,8 +37,8 @@ This product is **Lite Checker — not SOLAR Scanner**. It is not an anti-cheat,
 
 نسخه اجرایی فقط پس از ساخت و تست روی ویندوز منتشر می‌شود. در حال حاضر اگر فایل اجرایی تأییدشده‌ای در بخش Releases وجود نداشته باشد، به معنی آماده نبودن نسخه عمومی است.
 
-- **Releases:** https://github.com/aluradev-ir/SOLAR-Lite-Checker/releases
-- **Website:** https://aluradev.ir
+- **Releases:** https://github.com/solarstudio-ir/Solar-Max-Checker/releases
+- **Website:** https://github.com/solarstudio-ir/SOLAR-Studio
 - **Private development repository:** application source and engineering files are maintained separately and are not published here.
 
 ## حریم خصوصی
@@ -63,10 +63,10 @@ SOLAR Lite Checker برای نمایش اطلاعات منتخب سیستم و �
 | Platform | Windows 10 / 11 |
 | Architecture | x64 |
 | Mode | Read-only |
-| Website | https://aluradev.ir |
+| Website | https://github.com/solarstudio-ir/SOLAR-Studio |
 
 ## License
 
 All rights reserved. No permission to redistribute or modify is granted unless a license is added by the copyright holder.
 
-<p align="center"><strong>SOLAR Studio</strong> · <a href="https://aluradev.ir">aluradev.ir</a></p>
+<p align="center"><strong>SOLAR Studio</strong> · <a href="https://github.com/solarstudio-ir/SOLAR-Studio">aluradev.ir</a></p>
