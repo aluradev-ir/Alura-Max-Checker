@@ -2,7 +2,7 @@
 
 ## English
 
-AluraDev Lite Checker is designed as a local, read-only diagnostic utility.
+SOLAR Studio Lite Checker is designed as a local, read-only diagnostic utility.
 
 Before public release, the implementation must be reviewed to confirm:
 - Which system properties are read.
@@ -15,7 +15,7 @@ The application must not silently upload diagnostic reports. Any future online f
 
 ## فارسی
 
-AluraDev Lite Checker با هدف ارائه ابزاری محلی و فقط‌خواندنی طراحی شده است.
+SOLAR Studio Lite Checker با هدف ارائه ابزاری محلی و فقط‌خواندنی طراحی شده است.
 
 پیش از انتشار عمومی باید دقیقاً بررسی و مستند شود:
 - چه مشخصات سیستمی خوانده می‌شوند.
