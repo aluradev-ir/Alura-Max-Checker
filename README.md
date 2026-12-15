@@ -1,72 +1,129 @@
-# SOLAR Lite Checker
+<div align="center">
 
-<p align="center"><img src="assets/solar-lite-checker.svg" alt="SOLAR Lite Checker" width="100%"></p>
+<img src="assets/solar-lite-checker.svg" alt="SOLAR Lite Checker — Clear system insights" width="100%" />
 
-<p align="center"><strong>Clear system insights. No automatic changes.</strong><br>بررسی شفاف وضعیت سیستم، بدون تغییر خودکار تنظیمات</p>
+### 🧭 Know your system. Stay in control.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-87929E?style=flat-square" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/Architecture-x64-64748b?style=flat-square" alt="x64">
-  <img src="https://img.shields.io/badge/Mode-Read--only-FFB84D?style=flat-square" alt="Read only">
-  <img src="https://img.shields.io/badge/SOLAR Studio-Lite%20Checker-FFB84D?style=flat-square" alt="SOLAR Lite Checker">
-</p>
+**Read-only Windows diagnostics · Transparent results · Local-first principles**
 
-**SOLAR Lite Checker** is a lightweight Windows utility designed to present selected system configuration and security-status information in a clear, easy-to-read interface.
+![Platform](https://img.shields.io/badge/PLATFORM-Windows%2010%20%2F%2011-87929E?style=for-the-badge&labelColor=10151C)
+![Architecture](https://img.shields.io/badge/ARCH-x64-D9DDE2?style=for-the-badge&labelColor=10151C)
+![Mode](https://img.shields.io/badge/MODE-READ--ONLY-FFB84D?style=for-the-badge&labelColor=10151C)
+![Status](https://img.shields.io/badge/STATUS-DEVELOPMENT-E9B96E?style=for-the-badge&labelColor=10151C)
 
-**SOLAR Lite Checker** ابزاری سبک برای ویندوز است که اطلاعات منتخب سیستم و وضعیت برخی قابلیت‌های امنیتی را در محیطی ساده و قابل‌فهم نمایش می‌دهد.
+[🇬🇧 English](#-overview) · [🇮🇷 فارسی](#-معرفی-فارسی) · [🔐 Privacy](#-privacy--trust)
 
-## What it is
+</div>
 
-- A local system-information and status utility.
-- Designed for Windows 10 and Windows 11 x64.
-- Read-only by design: it does not automatically change Windows settings.
-- Built to communicate uncertain or unavailable values honestly.
+---
 
-## What it is not
+## 🧭 Overview
 
-This product is **Lite Checker — not SOLAR Scanner**. It is not an anti-cheat, does not inspect game files or player activity, does not detect cheats, and does not enforce server policies.
+**SOLAR Lite Checker** is a lightweight Windows utility designed to present selected system configuration and security-status information in a clear, easy-to-understand interface.
 
-## Product principles
+The goal is simple: make useful system information easier to inspect without silently changing the computer.
 
-- **Read-only:** no automatic changes to Defender, Secure Boot, TPM, drivers, or firmware.
-- **Transparent:** unavailable values should be reported as unknown, not guessed.
-- **Local-first:** diagnostic reports should not be silently uploaded.
-- **Responsible releases:** only tested builds should be distributed.
+> 🚧 **Development status:** This project is under development. The public repository is a product information page; availability of a verified executable depends on the Releases section. Do not treat this page as a download or production-readiness claim.
 
-## انتشار و دانلود
+## ✨ What it is
 
-نسخه اجرایی فقط پس از ساخت و تست روی ویندوز منتشر می‌شود. در حال حاضر اگر فایل اجرایی تأییدشده‌ای در بخش Releases وجود نداشته باشد، به معنی آماده نبودن نسخه عمومی است.
+- 🖥️ A local system-information and status utility.
+- 🪟 Designed for Windows 10 and Windows 11 x64.
+- 🔎 Focused on selected configuration and security indicators.
+- 📖 Designed to explain unavailable or uncertain values honestly.
 
-- **Releases:** https://github.com/solarstudio-ir/Solar-Max-Checker/releases
-- **Website:** https://github.com/solarstudio-ir/SOLAR-Studio
-- **Private development repository:** application source and engineering files are maintained separately and are not published here.
+## 🚫 What it is not
 
-## حریم خصوصی
+**SOLAR Lite Checker is not SOLAR Scanner.**
+
+- It is not an anti-cheat.
+- It does not inspect game files or player activity.
+- It does not detect cheats or enforce server policies.
+- It does not automatically modify Windows settings.
+
+## 🧩 Product principles
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔒 Read-only by design
+No automatic changes to Defender, Secure Boot, TPM, drivers, or firmware.
+
+### 🧠 Transparent results
+Unavailable values should be shown as unknown — never guessed.
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 Local-first
+Diagnostic information should remain local unless a clearly disclosed user action says otherwise.
+
+### 🧪 Responsible releases
+Only builds that pass the required Windows validation should be distributed.
+
+</td>
+</tr>
+</table>
+
+## 🛡️ Privacy & trust
+
+The product should communicate clearly:
+- What information is being inspected.
+- Why each value is displayed.
+- Whether any data leaves the device.
+- Which values could not be determined reliably.
 
 See [Privacy & Data Handling](docs/PRIVACY.md) for the public privacy principles.
 
-## فارسی
+## 🚀 Releases & availability
 
-SOLAR Lite Checker برای نمایش اطلاعات منتخب سیستم و وضعیت برخی تنظیمات ویندوز طراحی شده است.
+A verified executable will be linked here only when an appropriate release is published.
 
-- ابزار فقط‌خواندنی است و تنظیمات امنیتی یا سیستمی را خودکار تغییر نمی‌دهد.
-- اگر مقدار قابل‌اعتماد نباشد، باید «نامشخص» نمایش داده شود.
-- گزارش‌ها نباید بدون اطلاع کاربر به سرور ارسال شوند.
-- این محصول با SOLAR Scanner متفاوت است و هیچ قابلیت ضدتقلب یا اسکن فایل بازی ندارد.
+- 📦 **Releases:** [SOLAR Lite Checker releases](https://github.com/solarstudio-ir/Solar-Max-Checker/releases)
+- 🏠 **Publisher:** [SOLAR Studio](https://github.com/solarstudio-ir/SOLAR-Studio)
+- 🔧 **Development:** Application source and engineering files are maintained separately in a private repository.
 
-## Project
+## 🇮🇷 معرفی فارسی
+
+**SOLAR Lite Checker** ابزاری سبک برای ویندوز است که اطلاعات منتخب سیستم و وضعیت برخی قابلیت‌های امنیتی را در محیطی ساده و قابل‌فهم نمایش می‌دهد.
+
+هدف محصول این است که کاربر بتواند وضعیت سیستم خود را بهتر بشناسد، بدون اینکه برنامه به‌صورت پنهانی تنظیمات ویندوز را تغییر دهد.
+
+### ✨ اصول اصلی
+- 🖥️ نمایش اطلاعات منتخب سیستم و ویندوز
+- 🔒 طراحی فقط‌خواندنی؛ بدون تغییر خودکار تنظیمات
+- 🧠 نمایش شفاف مقادیر نامشخص، بدون حدس‌زدن
+- 🏠 اولویت با پردازش محلی اطلاعات
+- 🧪 انتشار نسخه اجرایی فقط پس از بررسی و تست معتبر
+
+### 🚫 تفاوت با SOLAR Scanner
+این محصول ابزار ضدتقلب نیست؛ فایل‌های بازی یا فعالیت بازیکن را بررسی نمی‌کند و هیچ سیاستی برای سرورهای بازی اعمال نمی‌کند.
+
+### 📦 انتشار
+نسخه اجرایی فقط پس از ساخت و تست روی ویندوز در بخش [Releases](https://github.com/solarstudio-ir/Solar-Max-Checker/releases) منتشر خواهد شد. تا پیش از آن، این صفحه صرفاً معرفی محصول است.
+
+## 📋 Project details
 
 | Item | Value |
-|---|---|
-| Product | SOLAR Lite Checker |
-| Publisher | SOLAR Studio |
-| Platform | Windows 10 / 11 |
-| Architecture | x64 |
-| Mode | Read-only |
-| Website | https://github.com/solarstudio-ir/SOLAR-Studio |
+|:--|:--|
+| 🏷️ Product | SOLAR Lite Checker |
+| 🏢 Publisher | SOLAR Studio |
+| 🪟 Platform | Windows 10 / 11 |
+| 🧱 Architecture | x64 |
+| 🔍 Operating model | Read-only |
+| 📦 Release channel | GitHub Releases |
 
-## License
+## 📄 License
 
 All rights reserved. No permission to redistribute or modify is granted unless a license is added by the copyright holder.
 
-<p align="center"><strong>SOLAR Studio</strong> · <a href="https://github.com/solarstudio-ir/SOLAR-Studio">GitHub</a></p>
+---
+
+<div align="center">
+
+**SOLAR LITE CHECKER** · *Clear insights. No surprises.*
+
+[☀️ SOLAR Studio](https://github.com/solarstudio-ir/SOLAR-Studio)
+
+</div>
